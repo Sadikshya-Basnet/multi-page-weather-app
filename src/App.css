@@ -1,0 +1,37 @@
+
+/* Navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #ffffff;
+}
+
+.nav-logo h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #4285f4;
+}
+
+.nav-links a.active {
+  color: #4285f4;
+  font-weight: bold;
+}
